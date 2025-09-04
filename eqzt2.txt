@@ -1,0 +1,26 @@
+EQZT1###
+ParentCohort=Key:{0xca386e22,0x0a64ed55,0x05342861}
+PropCount=0x00000017
+0x00000010:{"Exemplar Type"}=Uint32:0:{0x00000002}
+0x00000020:{"Exemplar Name"}=String:0:{"Lm38x22_ArcTriomphe_04C1"}
+0x099afacd:{"Bulldoze Cost"}=Sint64:0:{0x0000000000001356}
+0x27812810:{"Occupant Size"}=Float32:3:{38,52,22}
+0x27812821:{"Resource Key Type 1"}=Uint32:3:{0x5ad0e817,0xbadb57f1,0x04c10000}
+0x27812832:{"Wealth"}=Uint8:0:{0x03}
+0x2781284f:{"Landmark Effect"}=Sint32:2:{0x0000001e,0x00000012}
+0x27812851:{"Pollution at center"}=Sint32:4:{0x00000001,0x00000001,0x00000005,0x00000000}
+0x27812854:{"Power Consumed"}=Uint32:0:{0x00000001}
+0x29244db5:{"Flammability"}=Uint8:0:{0x00}
+0x49beda31:{"MaxFireStage"}=Uint8:0:{0x00}
+0x49cac341:{"Plop Cost"}=Sint64:0:{0x000000000000d6d8}
+0x68ee9764:{"Pollution radii"}=Float32:4:{1,2,0,0}
+0x8a2602b8:{"Item Icon"}=Uint32:0:{0xeac7d410}
+0x8a416a99:{"User Visible Name Key"}=Uint32:3:{0x2026960b,0x0a554ae0,0x2ac91d58}
+0xaa1dd397:{"SFX:Query Sound"}=Uint32:0:{0x2a8c9f8d}
+0xc8ed2d84:{"Water Consumed"}=Uint32:0:{0x00000001}
+0xc9b93a56:{"SFX:Default Plop Sound"}=Uint32:0:{0x6a5ec589}
+0xca416ab5:{"unknown"}=Uint32:3:{0x2026960b,0x0a554ae0,0x6ac91d60}
+0xca5b9305:{"Mayor Rating Effect"}=Sint32:2:{0x0000000f,0x00000100}
+0xea260589:{"Lot Resource Key"}=Uint32:0:{0xaac407c0}
+0xea54d286:{"Budget Item: Cost"}=Sint64:1:{0x000000000000006e}
+0x6a871b82:{"PluginPackID"}=Uint32:0:{0x00000003}

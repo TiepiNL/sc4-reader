@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<exemplars>
+	<properties>
+	    <group name="Resource Keys">
+			<property num="0x00000021" type="UInt32" name="File Resource Key"/>
+			<property num="0x27812020" type="UInt32" name="Resource Key Type 0"/>
+			<property num="0x27812821" type="UInt32" name="Resource Key Type 1" desc="The TGI reference to a model or animation."/>
+			<property num="0x09C80416" type="UInt32" name="Model Resource Key" desc="The TGI reference to a 3DM model." />
+			<property num="0x09C80417" type="UInt32" name="Headlight Model Resource Key" desc="The TGI reference to a car model's headlights."/>
+			<property num="0x8A2602B8" type="UInt32" name="Item Icon Key" desc="The TGI instance of a PNG icon file."/>
+			<property num="0x8A416A99" type="UInt32" name="User Visible Name Key" desc="The TGI instance of an LTEXT file for this objects user-visible name."/>
+			<property num="0xCA416AB5" type="UInt32" name="Description Key Type 1" desc="The TGI instance of an LTEXT file for this objects description."/>
+			<property num="0xca416b2a" type="UInt32" name="Description Key Type 2" desc="The TGI instance of an LTEXT file for this objects description."/>
+			<property num="0x8A2602BB" type="UInt32" name="Parent Button ID Key" desc="The TGI instance of the parent button in a menu."/>
+			<property num="0x28EBBC30" type="UInt32" name="Ordinance Resource Key"/>
+			<property num="0xE974EAA4" type="UInt32" name="Tunnel Resource Key Type"/>
+			<property num="0xCA271781" type="UInt32" name="Port Data Key1"/>
+			<property num="0xC9E69AF6" type="UInt32" name="Siren Model Resource Key"/>			
+			<property num="0x6a416b21" type="UInt32" name="Name Key"/>
+			<property num="0x27812825" type="UInt32" name="Flora Resource Key" desc="The TGI instance of a flora exemplar."/>
+	    </group>
+		<group name="Properties">
+			<property num="0x00000010" type="UInt32" name="Exemplar Type" desc="Defines the type of exemplar." />
+			<property num="0x00000020" type="String" name="Exemplar Name" desc="Defines the name of the exemplar." />			
+			<property num="0x099AFACD" type="SInt64" name="Bulldoze Cost" desc="The cost to bulldoze a building." />			
+			<property num="0x0A751675" type="UInt32" name="Simulator Date Interval" desc="The interval, in simulator time, between which events fire for this object."/>
+			<property num="0x27812810" type="Float32" name="Occupant Size" desc="The size, in meters, of this buildings bounding box."/>
+			<property num="0x27812832" type="UInt8" name="Wealth" desc="The wealth level of this building. Can be 1-3."/>
+			<property num="0x27812837" type="UInt8" name="Growth Stage" desc="The growth stage level of this building. Can be 1-8."/>
+			<property num="0x2781283F" type="Bool" name="Monopoly Piece"/>
+			<property num="0x27812840" type="UInt32" name="Demand Satisfied"/>
+			<property num="0x27812841" type="UInt32" name="Demand Created"/>
+			<property num="0x2781284F" type="SInt32" name="Landmark Effect"/>
+			<property num="0x27812850" type="SInt32" name="Park Effect" desc="The park effect, or YIMBY for residential, of this object."/>
+			<property num="0x27812851" type="SInt32" name="Pollution at center" desc="The pollution level at the center of this object."/>
+			<property num="0x27812854" type="UInt32" name="Power Consumed" desc="The amount of power consumed by this object."/>
+			<property num="0x29244DB5" type="UInt8" name="Flammability" desc="Determines how flammable this object is."/>
+			<property num="0x296E88E9" type="UInt8" name="Wealth Filter"/>
+			<property num="0x2A499F85" type="UInt32" name="Query Exemplar GUID"/>
+			<property num="0x49BEDA31" type="UInt8" name="MaxFireStage" desc="Determins how much, maximum, flame is visible when this object catches fire."/>
+			<property num="0x49CAC341" type="SInt64" name="Plop Cost" desc="The cost to place this building on the landscape."/>
+			<property num="0x4A764564" type="UInt32" name="Simulator Date Duration" desc="The time, in simulator time, for how long this event will take place."/>
+			<property num="0x4A89FCF3" type="Bool" name="Previewable"/>
+			<property num="0x4A9F188B" type="Bool" name="Light"/>
+			<property num="0x68EE9764" type="Float32" name="Pollution radii"/>
+			<property num="0x6A36AFAC" type="UInt32" name="SFX,Occupant Instance Sound"/>
+			<property num="0x6A5E0727" type="UInt8" name="Active Lot State"/>
+			<property num="0x6A871B82" name="PluginPackID"/>
+			<property num="0x6A959E71" type="Bool" name="Requires Power to Appear" desc="Determines weather a building requires power to appear on a zone or not."/>
+			<property num="0x6A95E503" type="Bool" name="Query as main building"/>
+			<property num="0x8A2602B9" type="UInt32" name="Item Order"/>
+			<property num="0x8A5E5DB8" type="Bool" name="Is Ground Model"/>
+			<property num="0xa977a86b" type="UInt32" name="Prop occupant class ID"/>
+			<property num="0xaa1dd396" type="UInt32" name="OccupantGroups"/>
+			<property num="0xaa1dd397" type="UInt32" name="SFX,Query Sound"/>
+			<property num="0xaa60e745" type="Float32" name="Goofy Stat Response Curve"/>
+			<property num="0xaa87817a" type="UInt32" name="SFX,Intersection Sound"/>
+			<property num="0xc8ed2d84" type="UInt32" name="Water Consumed" desc="The amount of water consumed by this object."/>
+			<property num="0xc98204b8" type="String" name="Visual effect name 0"/>
+			<property num="0xc98204b9" type="String" name="Visual effect name 1"/>
+			<property num="0xc9b93a56" type="UInt32" name="SFX,Default Plop Sound"/>
+			<property num="0xca5b9305" type="SInt32" name="Mayor Rating Effect" desc="The effect on the mayor rating this object inflicts. Can be positive or negative."/>
+			<property num="0xca5b9306" type="UInt8" name="Crime Effect"/>
+			<property num="0xca7515cc" type="UInt8" name="Simulator Date Start"/>
+			<property num="0xe9822d62" type="UInt32" name="kSC4BuildingNoModelProperty"/>			
+			<property num="0xea2e078b" type="UInt32" name="City Exclusion Group"/>
+			<property num="0xea3209f8" type="Bool" name="Conditional Building"/>
+			<property num="0xea54d286" type="SInt64" name="Budget Item, Cost"/>
+			<property num="0x4aa60ebc" type="UInt32" name="Capacity, user visible text"/>
+			<property num="0x8922041b" type="UInt32" name="Capacity, used value"/>
+			<property num="0x69220415" type="UInt32" name="Patient Capacity, used value"/>
+			<property num="0x6ad54804" type="SInt32" name="Monthly Cost, preview"/>
+			<property num="0x27812852" type="UInt32" name="Power generated" desc="The amount of power generated by a structure."/>
+			<property num="0xca271783" type="SInt64" name="Port monthly cost (x3)" desc="The monthly cost of a port times 3."/>
+			<property num="0x88ed3303" type="UInt32" name="Water produced" desc="The amount of water produced by this structure."/>
+			<property num="0x48d71ed5" type="SInt32" name="# of patrol cars" desc="The number of patrol cars available at a police station."/>
+			<property num="0x48d71ee0" type="SInt32" name="Max Inmate Capacity" desc="The maximum inmate capacity for a jail."/>
+			<property num="0x47bb3f30" type="UInt32" name="Initial Cap"/>
+			<property num="0x47bb3f41" type="UInt32" name="Type affected" desc="Each zone has it's own id"/>
+			<property num="0x27812834" type="UInt32" name="BuildingWealthLevelOccupance" desc="Residents/Jobs per building per wealth level"/>
+			<property num="0x4A2D49B9" type="UInt32" name="Cost Per Grid Square"/>
+			<property num="0x08F79B8E" type="Float32" name="% effect on air pollution"/>
+			<property num="0x28EBBC39" type="SInt32" name="Cost or Income (Signed value)"/>
+			<property num="0x28EBBC3A" type="Float32" name="Cost per resident"/>
+			<property num="0xA92AE446" type="Float32" name="School EQ Boost"/>
+			<property num="0x691B42B3" type="Float32" name="Education building : Radius of effect (x16)"/>
+			<property num="0x091B42A2" type="Float32" name="Health building : Radius of effect (x16)"/>
+			<property num="0x87CD6360" type="UInt8" name="Stage values count"/>
+			<property num="0x87CD6361" type="Float32" name="Stage 1 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6362" type="Float32" name="Stage 2 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6363" type="Float32" name="Stage 3 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6364" type="Float32" name="Stage 4 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6365" type="Float32" name="Stage 5 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6366" type="Float32" name="Stage 6 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6367" type="Float32" name="Stage 7 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6368" type="Float32" name="Stage 8 values (#Population#, #Percent#)"/>
+			<property num="0x87CD6330" type="UInt8" name="Class (employment)"/>
+			<property num="0xC9299659" type="Float32" name="HQ boost a building creates"/>
+			<property num="0xE90E25A3" type="Float32" name="Capacity of a transit building"/>
+			<property num="0xEA1CF220" type="Float32" name="Building aging: amount per month" desc="Controls how a building ages each month. The value is actually 1/(lifetime in months)."/>
+			<property num="0x0911E2E7" type="Float32" name="Building aging: maintenance cost increase" desc="Controls how a building ages each month. The first number is the fraction of the lifetime and the second is the maintenance multiplier."/>
+			<property num="0x8A1E07EE" type="Float32" name="Building aging: power output variation" desc="Controls how a building ages each month. The first number is the fraction of the lifetime and the second is the output multiplier."/>
+			<property num="0x27812852" type="UInt32" name="Power generated by power plant"/>
+			<property num="0xca516ab5" name="Monthtly Cost: user visible text"/>
+			<property num="0x6A4AEDED" type="Float32" name="Maximum Value for in-game Graph"/>
+			<property num="0xEA4AEDC6" type="Float32" name="Minimum Value for in-game Graph"/>
+			<property num="0x8A94EEE0" type="Float32" name="Monthly cost per tile: user visible text"/>
+			<property num="0x6A416B21" type="UInt32" name="Label"/>
+			<property num="0x28ebbc30" type="UInt32" name="Unique ID"/>			
+			<property num="0x28ebbc34" name="Description String"/>
+			<property num="0x28ebbc32" name="Name String"/>
+			<property num="0x28ebbc35" type="UInt32" name="First Year Available"/>
+			<property num="0x28ebbc36" type="Float32" name="Monthly Chance %"/>
+			<property num="0x28ebbc37" type="SInt32" name="Enactment Income $"/>
+			<property num="0x28ebbc38" type="SInt32" name="Retractment Income $"/>
+			<property num="0x28ebbc39" type="SInt32" name="Monthly ConstantIncome $"/>
+			<property num="0x28ebbc3a" type="Float32" name="Monthly Income Factor"/>
+			<property num="0x28ebbc3b" type="UInt32" name="Advisor ID"/>
+			<property num="0x28ebbc3c" type="Bool" name="Is an Income Ordinance"/>			
+			<property num="0xE91A0B5F" type="SInt64" name="Building's one year income"/>					
+			<property num="0x490E0AA6" type="SInt64" name="Loans: initial base value" desc="Controls the initial base value for the 'Take out New Loan' amount"/>
+			<property num="0x890E0AB4" type="SInt64" name="Loans: upper limit" desc="Controls the upper limit on the 'Take out New Loan' amount"/>
+			<property num="0x090E0AAC" type="UInt8" name="Loans: Max allowed loans" desc="Controls the maximum number of loans you can take out. Also has a multiplier effect for the borrowing limit"/>			
+			<property num="0x48EBD0B1" type="UInt32" name="Maximum rubbish burned" desc="Controls the maximum capacity of rubbish burned-divide inputted value by 100 though."/>
+			<property num="0x4918C925" type="Float32" name="R$$$ revenue multiplier"/>
+			<property num="0x4918C92C" type="Float32" name="C$$ revenue multiplier"/>
+			<property num="0x4918C93A" type="Float32" name="C$$$ revenue multiplier"/>
+			<property num="0x8918C937" type="Float32" name="C$$$ revenue multiplier"/>
+			<property num="0x8918C93E" type="Float32" name="IM revenue multiplier"/>
+			<property num="0xA9188EF5" type="Float32" name="R$ revenue multiplier"/>
+			<property num="0xA918C929" type="Float32" name="C$ revenue multiplier"/>
+			<property num="0xA918C942" type="Float32" name="ID revenue multiplier"/>
+			<property num="0xA9A36E47" type="Float32" name="I-HT revenue multiplier"/>
+			<property num="0xE918C920" type="Float32" name="R$$ revenue multiplier"/>
+			<property num="0x8A480DF7" type="Float32" name="All RCI revenue multiplier" desc="Only the first number effects ALL R/C/I revenue"/>
+			<property num="0x47BB3F20" type="SInt32" name="Initial cap"/>
+			<property num="0x0A4BC742" type="Float32" name="Volume of Lava"/>
+			<property num="0xAA12FCB8" type="Float32" name="Crime Probability Factor"/>
+			<property num="0x8A020200" type="UInt32" name="Terraforming Resource Type1"/>
+			<property num="0x8A020202" type="Float32" name="Default Terraforming Radius at each Zoom level"/>
+			<property num="0x8A020203" type="Float32" name="Terraforming Rate at each Zoom Level"/>
+			<property num="0x8A020204" type="UInt8" name="Direction of Terraforming"/>
+			<property num="0x8A020209" type="UInt32" name="Animal Type"/>
+			<property num="0x8A020302" type="Float32" name="Circle Radius at each zoom level"/>
+			<property num="0xAA2ED804" type="UInt32" name="Tool Image1B"/>
+			<property num="0xAA2ED805" type="UInt32" name="Tool Image1A"/>
+			<property num="0xCA271784" type="UInt32" name="Port Capacities"/>
+			<property num="0x27812870" type="UInt32" name="Prop type"/>
+			<property num="0xCA19D7CA" type="UInt32" name="SFX Background Sound"/>
+			<property num="0xAA5C04C8" type="Float32" name="Radiation fallout Radius"/>
+			<property num="0x4A271248" type="UInt32" name="Animation Resource Type 1A"/>
+			<property num="0x4A27124F" type="UInt32" name="Animation Resource Type 1B"/>
+			<property num="0x29B40134" type="UInt32" name="Abandonment Flammability Effect" desc="Normal value is 1.5"/>
+			<property num="0x29B4013B" type="Float32" name="No Water Flammability Effect" desc="Normal value is 1.25"/>
+			<property num="0x6A5A6702" type="Float32" name="Time to Total Destruction"/>
+			<property num="0xEA023290" type="Float32" name="Fire Effect on Mayor Rating(Short Term)"/>
+			<property num="0xEA023291" type="Float32" name="Flora Effect on Mayor Rating(Short Term)"/>
+			<property num="0xEA023292" type="Float32" name="Civic Building Effect on Mayor Rating(Short Term)"/>			
+			<property num="0x6A6564F4" type="UInt32" name="City Opinion Polls-Resource Data"/>
+			<property num="0x6A6564F6" type="Float32" name="City Opinion Polls-Poll Resource"/>
+			<property num="0x4A08C701" type="UInt32" name="Disaster ID"/>
+			<property num="0x6A9C7718" type="SInt64" name="Budget: New City Amount"/>
+			<property num="0xE94825B2" type="SInt32" name="Min Zone Size Allowed"/>
+			<property num="0xE94825B3" type="SInt32" name="Max Zone Size"/>
+			<property num="0xE94825B4" type="SInt64" name="Zoning Cost"/>
+			<property num="0xE94825B8" type="UInt32" name="Zone Color"/>
+			<property num="0xa977a86b" type="UInt32" name="kSC4PropClassIDProperty"/>
+			<property num="0x49a1e05a" type="UInt32" name="Requester Satisfaction"/>
+			<property num="0xe9a316eb" type="UInt8" name="Prop Wealth"/>
+			<property num="0xea123cef" type="UInt32" name="kSC4BuildingModelClassProperty"/>
+			<property num="0x0abfc024" type="UInt32" name="AppearanceZoomsFlag"/>
+			<property num="0x09132DE8" type="SInt64" name="Budget Item: Monthly Cost"/>
+			<property num="0x4835C6A4" type="Float32" name="Tile Position"/>
+			<property num="0x482CB441" type="UInt32" name="Bridges: Bridge Height" desc="This one seems to control the height of the bridge, however, the value seems to be the off-set from the land for the ramps which is what really seems to be the controlling factor here. That is, this item controls the (height) distance of the end of the bridge from the land where the bridge and land meet, and then the (height of the) bridge follows after that. Anyone wanting to change this item, don't set this to high, otherwise the game can't build the bridge"/>
+			<property num="0x482CB443" type="UInt32" name="Bridges: Bridge Resource: Bridge Ends" desc="this one seems to control the ends of the bridges for where the bridge meets the land, the first bridge piece that truncates from the land itself to the main part of the bridge"/>
+			<property num="0x482CB444" type="UInt32" name="Bridges: Bridge Resource: Direction" />
+			<property num="0x482CB445" type="UInt32" name="Bridges: Bridge Resource: Bridge Pieces" desc="this one seems to control the main pieces of the bridge. Controlling the main bits between the pylons (if any) and (between) the end pieces that truncate from the land" />
+			<property num="0x482CB446" type="UInt8" name="Bridges: Direction of Bridge Pieces" desc="This one seems to control the direction that each piece on the bridge is facing. This however does not include the Pylon pieces of the bridge, nor does it include the ends of the bridge where the bridge joins/meets the land" />
+			<property num="0x482CB447" type="UInt32" name="Bridges: Pylon Frequency" desc="this controls the frequency that the pylons (&amp; its bridge piece) appears. That is, how often the pylons (&amp; its bridge piece) appear when a bridge is built" />
+			<property num="0x482CB449" type="UInt32" name="Bridges: Bridge Resource: Bridge Pylons/Associated" desc="this controls the section of the bridge where the pylons are positioned, but it also seems to control a portion of the bridge itself, though this seems to be restricted to the piece that is connected with/to the pylon" />
+			<property num="0x482CB44A" type="UInt32" name="Bridges: Direction of Pylon/Associated Pieces" desc="This one seems to control the direction of the pylon pieces (&amp; its associated bridge piece). This does not include the main bridge pieces between the pylons, nor the ends of the bridge where the bridge meets the land" />
+			<property num="0x482CB44C" type="Float32" name="Bridges: Pylon Resource: Depth" desc="this seems to control the depth of the main pylons for the bridge, that/thus stem(ing) from the bridge itself" />
+			<property num="0x482CB457" type="Float32" name="Bridges: Suspended Bridge pylon height" />
+			<property num="0x482CB45A" type="UInt32" name="Bridges: Number of Suspended Bridge Pylon" />
+			<property num="0x482CB45C" type="UInt32" name="Bridges: Suspended Bridge Resource (Horz)" />
+			<property num="0x482CB45D" type="UInt32" name="Bridges: Suspended Bridge Resource (Vert)" />
+			<property num="0x482CD460" type="UInt32" name="Bridges: Distance between bridge &amp; suspended structure (1)" />
+			<property num="0x482CD461" type="UInt32" name="Bridges: Distance between bridge &amp; suspended structure (2)" />
+			<property num="0x482CD462" type="UInt32" name="Bridges: Pylon height from bridge" />
+			<property num="0x4A08C700" type="String" name="Disaster Resource Key" desc="This is a bit like a LotResouceKey for a building, except this is for disasters. For some of the disasters, this item is directly tied in with the Disaster ID. Changing this can change the disaster for the menu button/item, but some disasters it seems that the disaster ID also needs to be changed"/>
+			<property num="0x096E7574" name="Class ID: Watercraft"/>
+			<property num="0x296E756E" name="Class ID: Aircraft"/>			
+			<property num="0xC9A5A1BE" type="UInt32" name="Networks: SC4NetworkAssociater Type"/>
+			<property num="0x4A677E5F" type="SInt64" name="Budget Item: Monthly Cost (Landfill)"/>			
+			<property num="0x4A678060" type="Float32" name="Pathfinding Engine Heuristic" desc="I'm still not 100% sure what algorithm they are using, but to be guaranteed the fastest route, you must do the following:\n\nvalue = min/tile of the fastest method of transportation\n\ntake the fastest speed of travel (car, or Mass Transit), multiply it by 64, and divide 60 by the result.  That gives you minutes per tile.  In addition to that, there is never a need for the value to go below 0.003  The reason is that 0.003 always gets the best route in a large city, regaurdless of how fast the mode of travel is,  because the route can't go far enough out of the way to be unexplored."/>
+			<property num="0xA92356BB" type="Float32" name="Transport Tile Capacity: Intersetcion Reduction" desc="Transportation tile capacity reduction coefficient due to intersections.  The first value is on the intersection tile, the next two are the two tiles after the intersection tile.  I'm not entirely sure how it decides which direction the tail extends though.  It seem to extend in the direction of travel toward work, but maybe this is one of those things that flips when evening comes (in day/night view)"/>
+			<property num="0xA92356BA" type="Float32" name="Max Commute Time" desc="Maximum commute time within a single city.  This is actually 1/20th of the maximum commute time in minutes on the graph.  Hence, the value of 6 corresponds to 120 minutes."/>			
+			<property num="0x6A43150F" type="UInt32" name="Explosion Effect"/>
+			<property num="0x4A4A88F0" type="UInt8" name="Road Corner Indicator" desc="0c = right corner, 09 = left corner, 08 = normal"/>			
+			<property num="0x8989EC22" type="Float32" name="Construction: Scaffolding Height"/>
+			<property num="0x8989EC23" type="Float32" name="Construction: Scaffolding Corner Post Thickness"/>
+			<property num="0x8989EC24" type="Float32" name="Construction: Scaffolding Area"/>
+			<property num="0x8989EC25" type="Float32" name="Construction: Scaffolding Ceiling Cover Area"/>
+			<property num="0x8989EC27" type="Float32" name="Construction: Scaffolding Sides: Support Size"/>
+			<property num="0x8989EC28" type="Float32" name="Construction: Scaffolding Ceiling: Support Size"/>
+			<property num="0x6A469337" type="Float32" name="NeighbourDeal: Default Water Rate Increment"/>
+			<property num="0xEA46932C" type="Float32" name="NeighbourDeal: Default Power Rate Increment"/>
+			<property num="0xEA4AD2FF" type="Float32" name="NeighbourDeal Limiter"/>
+			<property num="0x29AB15C3" type="Bool" name="TerrainProperties: Load Water"/>
+			<property num="0x29AB15C4" type="Bool" name="TerrainProperties: Load Terrain"/>
+			<property num="0x29AB15C6" type="Float32" name="TerrainProperties: Terrain Sides Layer Depth"/>
+			<property num="0x48CD7B21" type="Float32" name="TerrainProperties: Water Level"/>
+			<property num="0x48CD7B26" type="Float32" name="TerrainProperties: Maximum Terrain Level"/>
+			<property num="0x48CD7B27" type="Float32" name="TerrainProperties: Minimum Terrain Level"/>
+			<property num="0xAA5C04C5" type="Float32" name="Explosion Radiation Output"/>
+			<property num="0xA8F149C5" type="UInt32" name="Flora Families" desc="the associated value(s) with this property is just the family id that a flora item may belong with/to"/>
+			<property num="0xE974EAA7" type="UInt32" name="Ground Pylon Supports" desc="this does not include supports for highway bridges, only the normal ground/raised highway supports"/>
+			<property num1="0x8A5E7B50" num2="0x8A5E7B60" type="UInt32" name="Playlist: Label and Song" desc="value for these properties is the label resource, the 2nd value is the Song resource. Last value I'm not to sure what it does, it's probably related to the button in the playlist itself, though that's just a hunch really. I suspect that the 2nd value here, the song maybe determined by its name in SimCitylocale, as that's where (the 2nd value) seems to point to {which subsequently correlates to the names in the Radio folders}]"/>
+			<property num="0x6A3FBDDA" type="UInt32" name="Sound FX Resource Key" desc="Links to a TRK or XA file in sound.dat for sound effects played for a given item."/>
+			<property num="0xEA3FBDD7" type="UInt32" name="Game Sounds FXs" desc="These are the various (background) sound(s) FXs heard in the game for various items/things. From game tools to (background) building sounds, to traffic sounds and more. The first value points to the set/group of sounds {XA files) the 2nd value points to the LEV file itself. These can be changed around, though I'm not sure of the limitation of this. It's rather funny though to be laying down water pipes and get the traffic noises in a completely blank city. I wouldn't be surprised if there's another property similar like this in these particular exemplars"/>
+			<property num="0xEA3FBDD7" type="UInt32" name="Sound FX Levels Resource Key" desc="Reference to sound LEV files in sound.dat. Referenced by GroupID and InstanceID."/>
+			<property num="0x090E0A9F" type="SInt64" name="Mayor Cutoff Limit" desc="Controls the point at which the game advises you to run for senator (normally at -100 000)"/>
+			<property num="0x0A3FB9A8" type="UInt32" name="Loan: Repayment Time" desc="Controls how many months you have to repay a loan"/>
+			<property num="0x87CD3700" type="UInt8" name="Max Development Stage Without Water"/>
+			<property num="0x0911E2E8" type="Float32" name="Funding Level of Power Plants Vs Decay Rate" desc="Funding, % of Decay) Tested this one by setting the value of 100% funding to 5000.  Opened a city and had an instant meltdown of all power plants.  Because of the resulting lag, I wouldn't recommend repeating this."/>
+			<property num="0xEA02327F" type="Float32" name="Tax Rate Change Effect on Mayor Rating" desc="(% change, MR effect)"/>
+			<property num="0xEA023280" type="Float32" name="Land Value Effect on Mayor Rating" desc="(R_Wealth_Level-Land_Value, Effect)  For the first value R$=1, R$$=2, R$$$=3 and Low LV=1, Med. LV =2, High LV=3.  For example, R$ living on High value land would look like this:  1-3=-2 so they would receive a 5 point increase in MR."/>
+			<property num="0xA92356B4" type="Bool" name="Traffic Congestion: by Volume" desc="(Walk, Car, Bus, Pass. Rail, Truck, Freight Rail, Subway)  Determines whether a form of transporation will create congestion if volume exceeds capacity."/>
+			<property num="0xA92356BF" type="Bool" name="Traffic Congestion: Speed Reduction Indicator" desc="(Walk, Car, Bus, Pass. Rail, Truck, Freight Rail, Subway)  Determines if a form of transportation suffers a speed reduction when congestion is above 100%."/>
+			<property num="0xA92356B9" type="Float32" name="Traffic Congestion: Speed Reduction Percent" desc="(% congestion, % of speed)  Determines percentage of the speed across a particular transportation tile based on the congestion of that tile.  Just found this one recently."/>
+			<property num="0x491332EA" type="Float32" name="Passenger Rail Speed"/>
+			<property num="0x491332EC" type="Float32" name="Freight Rail Speed"/>
+			<property num="0xEA540621" type="Float32" name="Education by Age: 1-10" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540622" type="Float32" name="Education by Age: 11-20" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540623" type="Float32" name="Education by Age: 21-30" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540624" type="Float32" name="Education by Age: 31-40" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540625" type="Float32" name="Education by Age: 41-50" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540626" type="Float32" name="Education by Age: 51-60" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540627" type="Float32" name="Education by Age: 61-70" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540628" type="Float32" name="Education by Age: 71-80" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0xEA540629" type="Float32" name="Education by Age: 81-90" desc="(Actual age, % in this age group)  Used for 'Population by Age' and 'Education by Age' graphs only."/>
+			<property num="0x87CD6398" type="Float32" name="Industry Desirability Slope" desc="(flatness [0-50], effect on desirability)  Higher numbers in the first value denote greater flatness.  As flatness increases, so does desirability for industrial."/>
+			<property num="0x87CD6399" type="Float32" name="Commercial NIMBY/YIMBY" desc="(Com NIMBY/YIMBY value, effect on desirability) negative numbers in the first value denote NIMBY, positive denote YIMBY"/>
+			<property num="0x87CD6340" type="Float32" name="Land Value Effect on Desirability"/>
+			<property num="0x87CD6341" type="Float32" name="Residential NIMBY/YIMBY"/>
+			<property num="0x87CD6343" type="Float32" name="Distance to R$" desc="(distance from R$, effect on desirability)  Has a clustering effect on residential development.  Also makes it desirable for CS$ to be near R$ sims."/>
+			<property num="0x87CD6344" type="Float32" name="Distance to R$$" desc="(distance from R$$, effect on desirability)  Has a clustering effect on residential development.  Also makes it desirable for CS$$ to be near R$$ sims."/>
+			<property num="0x87CD6345" type="Float32" name="Distance to R$$$" desc="(distance from R$$$, effect on desirability)  Has a clustering effect on residential development.  Also makes it desirable for CS$$$ to be near R$$$ sims."/>			
+			<property num="0x87CD6348" type="Float32" name="Educational Coverage" desc="(coverage, effect on desirability)  For R$ and R$$, if a tract is within the radius of an educational building, desirability is increased, otherwise, desirability is decreased.  I can't tell how coverage is determined (possibly proximity), but for R$$$, from 0 to .7 coverage has a lessening negative desirability effect.  From .75 to 1 coverage has a rising positive desirability effect."/>
+			<property num="0x87CD6349" type="Float32" name="Healthcare Coverage" desc="(coverage, effect on desirability)  Same as Educational Coverage, except with healthcare buildings."/>
+			<property num="0x87CD634A" type="Float32" name="Crime" desc="(amount of crime, effect on desirability)  No crime has a positive effect on desirability while high crime has a negative effect.  Affects all developer types and wealth levels to varying degrees."/>
+			<property num="0x87CD634B" type="Float32" name="Air Pollution" desc="(amount of air pollution, effect on desirability)  Low air pollution has a positive effect on desirability, while high air pollution has a negative effect.  ID is unaffected.  Affects all other developer types and wealth levels to varying degrees."/>
+			<property num="0x87CD634C" type="Float32" name="Water Pollution" desc="(amount of WP, effect on desirability)"/>
+			<property num="0x87CD634D" type="Float32" name="Garbage" desc="(amount of garbage, effect on desirability)"/>
+			<property num="0x87CD634E" type="Float32" name="Radiation" desc="(amount of radiation, effect on desirability)  Radiation kills all desirability for all developer types and wealth levels if it exists in an area."/>
+			<property num="0x87CD6391" type="Float32" name="Distance to CO$$" desc="(distance from nearest CO$$, effect on desirability)  The further away from the nearest CO$$ building that a tract is, the less desirable it is for CS$$ and CO$$."/>
+			<property num="0x87CD6392" type="Float32" name="Distance to CO$$$" desc="(distance from nearest CO$$$, effect on desirability)  The further away from the nearest CO$$$ building that a tract is, the less desirable it is for CS$$$ and CO$$$."/>
+			<property num="0xAA12FCB4" type="UInt8" name="Crime Locale Control"/>
+			<property num="0xAA12FCB7" type="UInt8" name="Crime Lot State"/>
+			<property num="0xC973C9AA" type="UInt8" name="Vehicle Sprite Conditions"/>
+			<property num="0xE90E25A1" type="UInt8" name="Transit I/O Attributes" desc="Defines transit input/output attributes for a building. Attributes are in lines of 4 values each. Known first values are 0x81 (entrance) and 0x82 (exit). Known second values are 0xF0 (roadside), 0x50 (roadtop), and 0xA0 (elevated). The third value determines the input value, and the fourth value determines the output value, for that line. Values are as follows: (0x0 pedestrian, 0x1 car, 0x2 bus, 0x3 passenger rail, 0x4 freight truck, 0x5 freight rail, 0x6 subway, 0x7 elevated train, 0x8 monorail)"/>
+			<property num="0x89590E6D" type="UInt32" name="Time Delay for Speed Setting" desc=""/>
+			<property num="0x89590E6E" type="Float32" name="FX Speed" desc=""/>
+			<property num="0x897E709F" type="Float32" name="24-Hour Clock Speed" desc=""/>
+			<property num="0x29233E8D" type="Float32" name="Firestation Funding Coverage Effect" desc="Fire Station's Funding Effect on Coverage Radius"/>
+			<property num="0x29233E94" type="Float32" name="Firestation Strike Effectiveness" desc="Fire Station's Effectiveness During a Strike"/>
+			<property num="0x29233E95" type="SInt32" name="Max Fire Strike Duration" desc="Fire Strike Duration Maximum (in days)"/>
+			<property num="0x69B425DB" type="Float32" name="Disconnected Firestation Effectiveness." desc="Effectiveness of an Unconnected Fire Station.  If a fire station doesn't have road access, its effectiveness is multiplied by this value."/>
+			<property num="0xEBFF69E7" type="Float32" name="Tax Boost Vs Difficulty Level" desc="Sets a tax boost amount to each difficulty level"/>
+			<property num="0xEA53B30F" type="Float32" name="Funding Effect on Educational Radius" desc="Funding Effect on Educational Radius.  Affects all educational buildings."/>
+			<property num="0x691894C6" type="Float32" name="Funding Effect on Student Capacity" desc="Funding Effect on Student Capacity.  Affects all educational buildings."/>
+			<property num="0x2918949E" type="Float32" name="Funding Effect on Patient Capacity" desc="Funding Effect on Patient Capacity.  Affects all health buildings."/>
+			<property num="0x0A53B2F9" type="Float32" name="Funding Effect on Health Radius" desc="Funding Effect on Health Radius.  Affects all health buildings."/>
+			<property num="0x4A1F38B5" type="Float32" name="Neutral Tax Rate" desc="Neutral Tax Rate.  Sets the tax rate that will not affect demand.  Based on population, but I have not determined if it is based on R population or RCI population yet."/>
+			<property num="0x891894AD" type="Float32" name="Education Funding" desc="Education Funding (Initial, Max).  Initial value will only affect the first educational building that is placed in a city.  There is an absolute max of 120, so setting the second value higher will not do any good."/>
+			<property num="0xA9189479" type="Float32" name="Health Funding" desc="Health Funding (Initial, Max).  Same as above, except that it affects health buildings instead of educational buildings."/>
+			<property num="0xC929C433" type="Float32" name="Educational Decay Rate" desc="Educational Decay Rate.  Determines how fast a sim's EQ decays naturally."/>
+			<property num="0x0929C439" type="Float32" name="Health Decay Rate" desc="Health Decay Rate.  Determines haw fast a sim's HQ decays naturally."/>
+			<property num="0x8A270FC3" type="Unit32" name="Port Data Key 0" desc="This is a file property support for the sea/air-port(s) Exemplars, for a variety of game data, and is referenced by Instance ID."/>
+			<property num="0x482CB46F" type="Unit32" name="Item Icon (Bridges)" desc=""/>
+			<property num="0x482CD466" type="Unit32" name="Item Name (bridges)" desc=""/>
+			<property num="0xC804DD87" type="Float32" name="Tunnels: Terrain Height/Gradient Criteria" desc="This Property influences the ability to bring up the tunnel option when building network items through mountainous terrain. Even though Subways and Pipes also have this property, this value seems to only effect transport networks only. There seems to be a Min:10, Max:89.5 values for the property. Anything higher than this and the value is not valid"/>
+			<property num1="0x8A5E7B61" num2="0x8A5E7B68" type="UInt32" name="Label &amp; Song" desc="Background music tracks."/>
+			<property num="0x49A2E8BE" type="Float32" name="Freight Trip Modifier" desc="Determines how many freight trips are made each month based on the number of industry jobs."/>
+			<property num="0x0BFC0A4C" type="Float32" name="Toll Booth Fare" desc=""/>
+			<property num="0x4BAE8FE0" type="Float32" name="Ground Vehicle Automata Speed" desc="By transport network type."/>
+			<property num="0x87CD6397" type="Float32" name="Short-Term Mayor's Rating Effect on Desirability" desc=""/>
+			<property num="0x8A0CBAA4" type="Float32" name="Base Criminality R$" desc=""/>
+			<property num="0x8A0CBAA5" type="Float32" name="Base Criminality R$$" desc=""/>
+			<property num="0x8A0CBAA6" type="Float32" name="Base Criminality R$$$" desc=""/>
+			<property num="0x49A34301" type="Float32" name="Unemployment Effect on Criminality" desc=""/>
+			<property num="0x8A0CBAAA" type="Float32" name="Crimes Committed Per Criminals" desc=""/>
+			<property num="0x8A0CBAAB" type="Float32" name="Auto-Suppresion of Crimes" desc="Determines if/when a criminal changes his mind based on police protection"/>
+			<property num="0x8A0CBAAD" type="Float32" name="% of Carry-over Criminals" desc=""/>
+			<property num="0xEA614F64" type="Float32" name="Jailbreak Min/Max" desc=""/>
+			<property num="0xEA614F65" type="Float32" name="Jailbreak Equity" desc="Determines the capacity the simulator tries to attain after a jailbreak occurs"/>
+			<property num="0xEA0232A0" type="Sint32" name="Riot Hotspot Definition" desc=""/>
+			<property num="0xEA0232A1" type="Float32" name="Hotspot Triggers Riot %" desc=""/>
+			<property num="0x4A1F38B6" type="Float32" name="Demand Effect by Variance from Neutral Tax Rate" desc=""/>
+			<property num="0x4A1F38C5" type="Float32" name="Initial Com. Demand Cap Relief per Connection" desc=""/>
+			<property num="0x4A1F38C9" type="Float32" name="% Ind. Demand Cap Relief from Airports" desc=""/>
+			<property num="0x29B4013D" type="Float32" name="Fire Probability vs. Hotspot Concentration" desc=""/>
+			<property num="0x29233E8F" type="Float32" name="Fire Station Max Funding" desc=""/>
+			<property num="0x0911E2E9" type="Float32" name="Usage vs. Utility Decay" desc=""/>
+			<property num="0x47E2C310" type="UInt8" name="Water Effect on Land Value" desc=""/>
+			<property num="0x47E2C320" type="Float32" name="Elevation Effect on Land Value" desc=""/>
+			<property num="0xE91B3AEE" type="Float32" name="% Effect on HQ" desc=""/>
+			<property num="0xE8F79C90" type="Float32" name="% Effect on Garbage Output" desc=""/>
+			<property num="0x0A469353" type="Float32" name="Surplus Basis for Neighbor Deal Costs" desc=""/>
+			<property num="0x4B61FFC9" type="Float32" name="Need Basis for Neighbor Deal Costs" desc=""/>
+			<property num="0xEA023275" type="Float32" name="Education Building's Effect on Mayor Rating" desc=""/>
+			<property num="0xEA023276" type="Float32" name="Health Building's Effect on Mayor Rating" desc=""/>
+			<property num="0xEA023279" type="Float32" name="Commute Time's Effect on Mayor Rating" desc=""/>
+			<property num="0xEA023278" type="Float32" name="Traffic Noise's Effect on Mayor Rating" desc=""/>
+			<property num="0xEA023270" type="Float32" name="Res NIMBY/YIMBY Effect on Mayor Rating" desc=""/>
+			<property num="0xEA023274" type="Float32" name="Radiation Effect on Mayor Rating" desc=""/>
+			<property num="0xEA023277" type="Float32" name="Crime Effect on Mayor Rating" desc=""/>
+			<property num="0xA92356B5" type="Bool" name="Direct Transfer to Destination"/>
+			<property num="0x2BE8E61B" type="Uint32" name="UI Driving Panel" desc="Property is referenced by Instance ID, and points to the User Interface file for the U-Drive-IT Driving Panel"/>
+			<property num="0x2BE8E6CB" type="Uint32" name="UI Icons(U-Drive-It)" desc="These are the main Icons/Images on the Driving Panel"/>
+			<property num="0xEC1B2361" type="Uint32" name="UI Status Window" desc="Property is referenced by Instance ID, and points to the User Interface file for the Status Window. The Status Window displays the Control Keys for each of the vehicles"/>			
+			<property num="0x68ED1736" type="" name="Population Served" desc="Population served for utilities and garbage."/>
+			<property num="0x88ED1059" type="" name="City Garbage Reduction" desc="The city garbage reduced by these %"/>
+			<property num="0x27812820" type="UInt32" name="Network Model Resource Key" desc="A model resource key used by network type and other peices"/>
+			<property num="0x6911E2DF" type="Float32" name="Funding Effect on Power Output" desc="Funding Effect on Power Output"/>
+			<property num="0x6A410BF2" type="Float32" name="Funding Effect on Water Output" desc="Funding Effect on Water Output"/>
+			<property num="0xAA12FCB1" type="UInt32" name="Crime Data: View Symbol" desc="This points to a FSH file that is used in the Data-View: Crime mini map."/>
+			<property num="0x0BD86FD3" type="UInt8" name="Ferry Transit Type" desc="Can be one of two values:  0x00 = pedestrian only, 0x01 = car and pedestrian. Setting this to any other number disables the Ferry."/>
+			<property num="0xEA4025A9" type="Float32" name="Maximum Water Funding" desc="Maximum Water Funding"/>
+			<property num="0xE911E2D1" type="Float32" name="Maximum Power Funding" desc="Maximum Power Funding"/>
+			<property num="0xEA023273" type="Float32" name="Garbage Effect on Mayor Rating" desc="Garbage Effect on Mayor Rating"/>
+			<property num="0xEA023271" type="Float32" name="Air Pollution Effect on Mayor Rating" desc="Air Pollution Effect on Mayor Rating"/>
+			<property num="0xEA023272" type="Float32" name="Water Pollution Effect on Mayor Rating" desc="Water Pollution Effect on Mayor Rating"/>
+			<property num="0xC941B02E" type="Float32" name="Air Pollution Effect on HQ" desc="Air Pollution Effect on HQ"/>
+			<property num="0xA941B028" type="Float32" name="Water Pollution Effect on HQ" desc="Water Pollution Effect on HQ"/>
+			<property num="0x6941B022" type="Float32" name="Garbage Effect on HQ" desc="Garbage Effect on HQ"/>
+			<property num="0x47e2c383" type="Float32" name="Difficulty Modifier:Stage Limits" desc="Instead of lowering the stage limits for the easier levels, like the Prima Guide suggests, the simulator actually multiplies the population for stage limit use only.  These values are the multipliers that it uses for each difficulty level."/>
+			<property num="0x4a1f6300" type="Float32" name="Difficulty Modifier:Extrapolated Demand" desc="These values modify the amount of demand that is extrapolated from neighbor cities, based on difficulty level."/>
+			<property num="0x295961F2" type="UInt32" name="Lot Retaining Wall Texture Reference" desc="Reference to the texture, by id, used by the lot retaining wall."/>
+			<property num="0x083DC487" type="Float32" name="Flora Map Table" desc="BIG 256 rep property.  Works much like the texture map table in the INI file at ID aa597172.  The correct dimensions for this map table is 16x16.  Rows are for increasing elevation.  The top lines would then be for the lowest elevations while the last lines would be for the highest elevations.  Columns, I believe, stand for temperature ranges.  Columns on the left are the coldest, while columns on the right are the warmest.  The range for the values of this property is anything between 1 and 0.  At the moment I do not know exactly what the numbers stand for, but they might stand for moisture levels."/>
+			<property num="0x2A0348BA" type="UInt32" name="Next Tree Clump ID" desc="The god mode flora tool plants one of three flora types:  Oak, Pine, and Scrub.  These three groups are further broken down into 5 clumps, each one with more trees on it.  For example:  For Oak Tree clump 1, this property would point to the ID of Oak Tree clump 2."/>
+			<property num="0xAB9EC143" type="UInt32" name="Datamap: Overlay Colours" desc="In order of: Streets, Rail, OneWayRoads, Roads, Avenues, Monorail, ElevatedRail, GroundHighways, ElevatedHighway, Airports, Seaports, Recreational, Unknown, Health/Education/Rewards/BusinessDeals/Civic/RCI Zones/Utilities/Landmarks"/>
+			<property num="0xCA416B3F" type="UInt32" name="MySim: Initial Name" desc="This is the initial Name of the MySim"/>
+			<property num="0x096E5653" type="Float32" name="Parameters: Height Level" desc="This controls the height level at which the underground items are built, relative to the ground. Increasing this increases the height level of the actual subways/pipes when built"/>
+			<property num="0xA96E5641" type="Float32" name="Parameters: Depth Level" desc="This controls the depth level at which the underground items are built, relative to the ground. Increasing this increases the depth level of the actual subways/pipes when built"/>
+			<property num="0x07B36C71" type="Float32" name="Parameters: Gradient Build1" desc="Seems to influence the slope [rate of rise/fall] at which network items build when going up/down hills,mountains etc and the ends stemming off of bridges"/>
+			<property num="0x879D12E7" type="Float32" name="Parameters: Gradient Build2" desc="Seems to influence the slope [rate of rise/fall] at which network items build when going up/down hills,mountains etc and the ends stemming off of bridges. This property though seems to be a bit more sensitive than property 0x07B36C71"/>
+			<property num="0x4A270DB0" type="Float32" name="Parameters: Automata Time per Tile" desc="Time spent, in seconds, per tile for the Automata that lays down the network items"/>
+			<property num="0x8A2D49EA" type="UInt32" name="Cost Per Segment [Bridges]" desc="This is the cost per Bridge segment for bridges"/>
+			<property num="0x8A2D49F0" type="UInt32" name="Cost Per Segment [Tunnels]" desc="This is the cost per Tunnel segment for Tunnels"/>
+			<property num="0xEA86E3B5" type="UInt32" name="Bulldoze Cost [Networks]" desc="This is the cost to bulldoze a segment of network"/>
+			<property num="0x4A149631" type="Float32" name="Prop Appearance Time (begin, end)" desc="Controls what time of day that some props/effects show up.  Values are based on 24-hour clock notation (e.g.  5 pm would be 17)."/>
+			<property num="0x68F5436A" type="UInt32" name="Water: Spread Radius" desc="Controls how far water will travel from pipes/water buildings."/>
+			<property num="0x8A40620B" type="UInt32" name="Water Pollution Disappation Speed" desc="Controls how qickly water pollution will disappate in the Water Pollution dataview.  This is visual only and does not affect the water pollution graph."/>
+			<property num="0xAA161F81" type="UInt32" name="Water Plants: Environmental Shutdown" desc="Controls how much pollution a water building can operate in before being shut down by environmentalists."/>
+			<property num="0xCA7138C4" type="Float32" name="Pipe Upkeep vs Water Funding" desc="Controls how far you can reduce water funding before pipe degradation starts occurring."/>
+			<property num="0xAA713782" type="Float32" name="Powerline Upkeep vs Power Funding" desc="Controls how far you can reduce power funding before powerlines begin degrading."/>
+			<property num="0xA911E2F1" type="UInt32" name="Power: Spread Radius" desc="Controls how far a lot's power perimeter extends.  Double this number to determine the maximum distance between two lots for power conveyance."/>
+			<property num="0x4A0B47EC" type="UInt32" name="Dataview Scale: Maximum" desc="Determines the maximum for each dataview.  Color-coding is scaled proportionately based on this number."/>
+			<property num="0x89136440" type="UInt8" name="Water Constraint Verifier" desc="his one is found in the lot exemplars for things like the beach, the ferries, and the seaport.  If set to 0, the lot can only be placed on land.  If it is set to anything else, the lot acts normally, requiring a coastline."/>
+			<property num="0x29233E98" type="Float32" name="trike Chance: Fire Stations" desc="Strike Chance for Fire Stations (% funding, % chance)"/>
+			<property num="0x691894A4" type="Float32" name="Strike Chance: Healthcare" desc="Strike Chance for Healthcare (% funding, % chance)"/>
+			<property num="0xC91894CB" type="Float32" name="Strike Chance: Education" desc="Strike Chance for Education (% funding, % chance)"/>
+			<property num="0x68DDAE9E" type="Float32" name="Strike Chance: Police" desc="Strike Chance for Police Stations (% funding, % chance)"/>
+			<property num="0x89189482" type="Float32" name="trike Effectiveness: Healthcare" desc="Determines the efficiency of a healthcare building during a strike.  Note that patient capacity no longer changes, only the quality of service."/>
+			<property num="0xE91894B3" type="Float32" name="Strike Effectiveness: Education" desc="Determines the efficiency of an educational building during a strike.  Student capacity is no longer affected, only the grade of the school."/>
+			<property num="0x68DDAE9A" type="Float32" name="Strike Effectiveness: Police" desc="Determines the efficiency of a police station during a strike."/>
+			<property num="0x89189495" type="Float32" name="Funding Requirement: End Healthcare Strike" desc="Determines the funding level that must be in place for a healthcare strike to end."/>
+			<property num="0x691894CD" type="Float32" name="Funding Requirement: End Education Strike" desc="Determines the funding level that must be in place for an education strike to end."/>
+			<property num="0x29233E96" type="Float32" name="Funding Requirement: End Firestation Strike" desc="Determines the funding level that must be in place for a firestation strike to end."/>
+			<property num="0x68DDAE93" type="Float32" name="Funding Effect on Police Radius" desc="Funding Effect on Police Radius"/>
+			<property num="0x68DDAE9A" type="SInt32" name="Maximum Police Strike Duration (in days)" desc="Just like fire station strikes, the strike will end on the month following the expiration set in this property."/>
+			<property num="0xCA027325" type="Float32" name="HQ Inheritance" desc="Dictates the % of health quotient passed on from one generation to the next."/>
+			<property num="0xCA027328" type="Float32" name="EQ Inheritance" desc="Dictates the % of education quotient passed on from one generation to the next."/>
+			<property num="0x6941A67F" type="Float32" name="HQ Effect on Life Expectancy" desc="HQ Effect on Life Expectancy"/>
+			<property num="0x0C032488" type="Float32" name="Default Tax Rate (Easy, Medium, Hard)" desc="Sets the starting tax rate for a new city depending on the difficulty level."/>
+			<property num="0x69A36E40" type="Float32" name="IA Revenue Multiplier" desc="IA Revenue Multiplier"/>
+			<property num="0xEA02327B" type="Float32" name="Short-Term MR Reduction Factor" desc="Determines the effect on short-term mayor rating from one month to the next."/>
+			<property num="0x29B4013C" type="UInt32" name="Fire Hotspot Definition" desc="Identifies a hotspot as a number of tiles that have a certain flammability within a certain radius. (Flammability, Radius, # of tiles)"/>
+			<property num="0x27812824" type="UInt32" name="PropConfigPropertyPropObjectData" desc="This is very similar to the LotConfigProperty... except that it is for prop families.  It is set up in 8-rep sections.  Each of these sections have the following format:\r\n#1  0 or 1 -- Unknown meaning\r\n#2-4  Unknown -- Possibly Location Coordinates\r\n#5  0x27812821 or 0x27812820 -- determines if #6-8 point to Resource Key Type 0 or 1\r\n#6-8  TGI for #5 -- Points to an S3D file"/>
+		</group>
+		<group name="Menu, Data Map, and Graph Properties">
+			<property num="0xEA54D283" type="UInt32" name="Data key1B-BudgetMenuCategory"/>
+			<property num="0xEA54D284" type="UInt32" name="Data key1C-BudgetMenuCategory"/>
+			<property num="0xEA54D285" type="UInt32" name="Data key1A-Various"/>
+			<property num="0x4A0B47F2" type="UInt32" name="DataMap Legend: Colored icons"/>
+			<property num="0x4A0B47F3" type="UInt32" name="DataMap Legend: Labels"/>
+			<property num="0x4A0B47E4" type="UInt32" name="DataMap Resource Data-1B"/>
+			<property num="0x4A0B47E5" type="UInt32"  name="DataMap Resource Data-1A"/>
+			<property num="0x4A0B47E0" type="UInt32" name="DataMap: City Overlay: Resource-1A"/>
+			<property num="0x4A0B47EB" type="UInt32" name="DataMap: City Overlay: Network Transparency"/>
+			<property num="0x4A0B47E1" type="Bool" name="DataMap: City Overlay: Resource Switch-1A"/>
+			<property num="0x4A0B47F0" type="Bool" name="DataMap: City Overlay: Resource Switch-1B"/>
+			<property num="0x4A0B47E3" type="UInt32" name="DataMap: City Overlay: Underground Switch-2A"/>
+			<property num="0x4A0B47F1" type="UInt8" name="DataMap: City Overlay: Underground Switch-2B"/>
+			<property num="0x4A0B47E9" type="UInt32" name="DataMap: Building: Resource-A"/>
+			<property num="0x4A0B47EF" type="UInt32" name="DataMap: Building: Color Resource-B"/>
+			<property num="0x4A0B47EE" type="UInt32" name="DataMap: Building: Radius Color Resource-C"/>
+			<property num="0x6B7C5CDD" type="Uint32" name="DataMap: Network Transport Type" desc="This seems to control the different Network Transportation types that are shown in each of the Traffic Volume DataViews"/>
+			<property num="0x8A3F1505" type="UInt32" name="Submenu Key: Zoning: Residential Menu"/>
+			<property num="0x8A3F14DC" type="UInt32" name="Submenu Key: Zoning: Commercial Menu"/>
+			<property num="0x8A3F1502" type="UInt32" name="Submenu Key: Zoning: Industrial Menu"/>
+			<property num="0x00004005" type="UInt32" name="Submenu Key: Networks: Highway &amp; Ramps Menu"/>
+			<property num="0x00004001" type="UInt32" name="Submenu Key: Networks: Rails &amp; Depots Menu"/>
+			<property num="0x00004002" type="UInt32" name="Submenu Key: Networks: Miscellaneous Transport Menu"/>
+			<property num="0x00004000" type="UInt32" name="Submenu Key: Networks: Road Menu"/>
+			<property num="0x00004003" type="UInt32" name="Submenu Key: Utilities: Power Plant Menu"/>
+			<property num="0x00004004" type="UInt32" name="Submenu Key: Utilities: Water Plant Menu"/>
+			<property num="0x2A49D7CA" type="UInt32" name="Submenu Key: Utilities: Sanitation Menu"/>
+			<property num="0x6A33D682" type="UInt32" name="Submenu Key: Terraforming: MakeMountains Menu"/>
+			<property num="0xEA33D694" type="UInt32" name="Submenu Key: Terraforming: GougeValleys Menu"/>
+			<property num="0x8A3143B7" type="UInt32" name="Submenu Key: Terraforming: LevelTerrain Menu"/>
+			<property num="0x8A3F131B" type="UInt32" name="Submenu Key: Terraforming: CreateFauna Menu"/>
+			<property num="0x6A4AEEDF" type="UInt8" name="Graph and Icon Color"/>
+			<property num="0xAA4C0D1B" type="UInt32" name="Graph Type i.e. Bar or Line graph"/>
+			<property num="0x6A4AEEE3" type="UInt32" name="Graph Color-1A"/>
+			<property num="0x6A4AEEE4" type="UInt8" name="Graph Color-1B"/>
+			<property num="0x6A4AEEE5" type="UInt8" name="Graph Color-1C"/>
+			<property num="0x6A4AEE40" type="UInt32" name="Graph resource data"/>
+			<property num="0x6A4AEEDC" type="UInt32" name="Graph legend label"/>
+			<property num="0x4A0B47F4" type="UInt32" name="Graph map titles"/>
+			<property num="0x6A4AEEE2" type="Float32" name="Graph: data value adjuster" desc="This controls the real value of data displayed in the graph. E.g. 1=100%, 0.01=10% of real value"/>
+			<property num="0x6A4AEDEF" type="Float32" name="Graph: value increment setting"/>
+			<property num="0x6A4AEE5F" type="UInt32" name="Graph Resource Data-Supplimentary"/>
+		</group>
+		<group name="Lot Properties">			
+			<property num="0xea260589" type="UInt32" name="Lot Resource Key"/>			
+			<property num="0x88EDC798" type="UInt32" name="Lot Retaining Wall Reference"/>
+			<property num="0x88FCD877" type="UInt32" name="Lot Retaining Wall Texture Reference"/>
+			<property num="0x4a4a88f0" type="UInt8" name="LotConfigPropertyRoadRequirement"/>
+			<property num="0x699B08A4" type="Float32" name="LotConfigPropertyMinSlopeAllowed"/>
+			<property num="0xe99b068c" type="Float32" name="LotConfigPropertyMaxSlopeAllowed"/>
+			<property num="0xe99b068d" type="UInt8" name="LotConfigPropertyDoConstruction"/>			
+			<property num="0x88EDC789" type="UInt8" name="LotConfigPropertyVersion"/>
+			<property num="0x88EDC790" type="UInt8" name="LotConfigPropertySize"/>
+			<property num="0x88EDC791" type="UInt32" name="LotConfigPropertyFamily"/>
+			<property num="0x88EDC792" type="UInt8" name="LotConfigPropertyMaxSlopeBeforeLotFoundation"/>
+			<property num="0x88EDC793" type="UInt8" name="LotConfigPropertyZoneTypes"/>
+			<property num="0x88EDC795" type="UInt8" name="LotConfigPropertyWealthTypes"/>
+			<property num="0x88EDC796" type="UInt8" name="LotConfigPropertyPurposeTypes"/>
+			<property num="0x88EDC900" type="UInt32" name="LotConfigPropertyLotObject"/>
+			<property num1="0x88EDC901" num2="0x88EDCDFF" type="UInt32" name="LotConfigPropertyLotObjectData" desc="Contains settings for a single config type for a single tile in a lot config property object."/>
+		</group>
+		<group name="MySim Properties">
+			<property num="0xEA296F8F" type="String" name="MySim: Default Name" desc="This is the name used in the absence of a valid MySim: Initial Name property"/>
+			<property num="0xEA296F91" type="Bool" name="MySim: Sex" desc="Controls the sex of the MySim, 0 = female, 1 = Male"/>
+			<property num="0xEA296F90" type="UInt8" name="MySim: Star Sign" desc="Controls the initial star sign of the MySim, 0-12 controls which star sign"/>
+			<property num="0xEA296F8D" type="UInt32" name="MySim: Picture" desc="Controls the picture of the MySim in the MySim menu"/>
+		</group>
+		<group name="Effect/Adjustment Properties">
+			<property num="0x28ED0380" type="Float32" name="% effect on crime"/>
+			<property num="0x28F42AA0" type="Float32" name="% effect on flammability"/>
+			<property num="0x2A653110" type="Float32" name="Cs$ Demand Effect"/>
+			<property num="0x2A653120" type="Float32" name="Cs$$ Demand Effect"/>
+			<property num="0x2A653130" type="Float32" name="Cs$$$ Demand Effect"/>
+			<property num="0x2A654100" type="Float32" name="I-Ag demand effect"/>
+			<property num="0x2A654200" type="Float32" name="I-D demand effect"/>
+			<property num="0x2A654300" type="Float32" name="I-M demand effect"/>
+			<property num="0x2A654400" type="Float32" name="I-Ht demand effect"/>
+			<property num="0x8A612FEE" type="SInt32" name="Mass transit usage strategy adjustment (9 values)"/>
+			<property num="0xA8F4EB0C" type="Float32" name="% effect on water consumption"/>
+			<property num="0xA92D9D7A" type="Float32" name="% effect on education"/>
+			<property num="0xAA5B8407" type="SInt32" name="Mayor Rating Effect"/>
+			<property num="0x2A653320" type="Float32" name="% effect on Co$$"/>
+			<property num="0x2A653330" type="Float32" name="% effect on Co$$$"/>
+			<property num="0x0911E117" type="Float32" name="% effect on power consumption"/>
+			<property num="0xC9299662" type="Float32" name="Effect (% on EQ) on age"/>
+		</group>
+		<group name="Police and Fire Settings">
+			<property num="0x48D71ED0" type="SInt32" name="Police: Center strength"/>
+			<property num="0x48D71ED1" type="SInt32" name="Police: Outer strength"/>
+			<property num="0x48D71ED2" type="Float32" name="Police: Radius of effect (x16)"/>
+			<property num="0xE9AEE3DB" type="UInt8" name="# to dispatch (both fire and police)"/>
+			<property num="0x48D71ED9" type="SInt32" name="Police: Dispatched center strength"/>
+			<property num="0x48D71EDA" type="SInt32" name="Police: Dispatched outer strength"/>
+			<property num="0x48D71EDB" type="Float32" name="Police: Dispatch Radius of effect (x16)"/>
+			<property num="0x08F55DC0" type="SInt32" name="Fire: Center strength"/>
+			<property num="0x08F55DC1" type="SInt32" name="Fire: Outer strength"/>
+			<property num="0x08F55DC2" type="Float32" name="Fire: Radius of effect (x16)"/>
+			<property num="0x29233E9A" type="SInt32" name="Fire: Dispatched center strength"/>
+			<property num="0x29233E9B" type="SInt32" name="Fire: Dispatched outer strength"/>
+			<property num="0x29233E9C" type="Float32" name="Fire: Dispatch Radius of effect (x16)"/>
+			<property num="0x08f55dc5" type="SInt32" name="Fire: trucks"/>
+		</group>
+		<group name="Traffic Simulator/Transit Settings">
+			<property num="0x4953E8A4" type="UInt8" name="Initial R$ Commute spread (MT, Car, Fastest)"/>
+			<property num="0x4953E8A5" type="UInt8" name="Initial R$$ Commute spread"/>
+			<property num="0x4953E8A6" type="UInt8" name="Initial R$$$ Commute spread"/>
+			<property num="0xA92356B3" type="Float32" name="Capacity" desc="Capacity of transit tiles. Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332E7" type="Float32" name="Walk speed" desc="Walking speed along transit tiles.  Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332E8" type="Float32" name="Car speed" desc="Car speed along transit tiles.  Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332E9" type="Float32" name="Bus speed" desc="Bus speed along transit tiles.  Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332EA" type="Float32" name="Freight speed" desc="Freight speed along transit tiles.  Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332EB" type="Float32" name="Truck speed" desc="Truck speed along transit tiles.  Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332EC" type="Float32" name="Pass Rail speed" desc="Passenger train speed along transit tiles. Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332ED" type="Float32" name="Subway speed" desc="Subway speed along transit tiles.  Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332EE" type="Float32" name="Elevated Rail speed" desc="Elevated rail speed along transit tiles. Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x491332EF" type="Float32" name="Monorail speed" desc="Monorail speed along transit tiles. Order is: (Road, Rail, Highway, Street, Pipes, PowerPoles, Avenue, Subway, Elevated Rail, Monorail, Unknown, Ground Highway)"/>
+			<property num="0x29136788" type="Float32" name="Global Transit Cap. Modifier" desc="Global transit capacity decrease modifier, in percentage. A value of 0.0 means capacities unaltered. A vlaue of 1.0 means capacities are all maxed. Affexts MT usage as well by increasing numbers of MT passengers."/>
+			<property num="0x6A84493E" type="Float32" name="Cost per month per tile"/>
+			<property num="0xE90E25A2" type="Float32" name="Transit Switching Costs (in minutes)"/>
+			<property num="0xA92356B1" type="Float32" name="Transportation Step Fare" desc="Fares recieved in simoleans per transportaion step (moving from one tile to an adjacent tile) per sim. Values correspond in the following order: (Walk, Drive, Bus, Passenger rail, Truck, Frieght rail, Subway)"/>			
+			<property num="0xA92356B0" type="Float32" name="CT Cost for Pothole" desc="If I understand the guide correctly, the number of potholes is determined as a function of the funding for transportation.  This is the cost (in minutes) for a sim encountering a pothole along his route."/>
+			<property num="0xA92356BE" type="Float32" name="Local Traffic Modifier (R,C,I)" desc="The entire city is divided into 4x4 grids. If a grid contains both developed lots and streets/roads/highways, local traffic is created on the streets/roads/highways based on pop/job density, modified by this value.  The traffic created within a grid stays in that grid and does not bleed into other grids." />
+			<property num="0x87CD6346" type="Float32" name="Traffic Noise/Customer Count" desc="(congestion, effect on desirability)  Traffic Noise and Customer Count are directly related to congestion (per the7trumpets in another thread).  So low congestion has a positive effect on residential and IA, but a negative effect on commercial.  High congestion has a positive effect on commercial, but a negative effect on residential.  Commercial office is affected by this, just not as much as commercial services."/>
+			<property num="0x87CD6347" type="Float32" name="Trip Length/Commute Time" desc="(trip length/commute time, effect on desirability) As trip time for industrial increases, desirability of a tract decreases for industrial.  For commute time, I do not know how inherent commute time is determined, but this property does not determine it in any way.  It is possible that an undeveloped tract simply uses distance to the nearest com or ind development.  As this distance, and thus commute time, increases, desirability of a tract decreases for residential."/>
+			<property num="0xCA5F7821" type="Float32" name="TransitSwitchTimeFunding" desc=""/>
+			<property num="0x0BD86FD4" type="Float32" name="Train Gnarls" desc="Train Gnarls Based on MT Funding.  Basically controls the rail equivalent of potholes.  I was never able to get a derailment with gnarls present on the tracks, despite the guide saying that trains are virtually assured of one if it hits a gnarl.  For this reason, 0x0BF86FD5 may be hard to verify.  I believe that it is the % chance of derailment, but I cannot prove it."/>
+			<property num="0x4BE09EC9" type="Float32" name="Car Pile-up Chance" desc="% Chance of Pile Up Based on Congestion.  Similar to train derailment, setting this to 1 (i.e. 100%) does not create constant pile ups.  However, the number is greatly increased from the standard settings."/>
+		</group>
+		<group name="UDrive-It">
+			<property num="0x2BE8FBF3" type="UInt32" name="UDriveIt Vehicle Panel Exemplar Key"/>
+			<property num="0x4BE0D7C4" type="UInt32" name="UDriveIt Vehicle Icon Key"/>
+		</group>
+	</properties>
+</exemplars>

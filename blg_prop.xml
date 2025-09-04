@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bdlg_tweaker>
+<properties>
+<property desc="0x49CAC341" name="Plop Cost" color="255,215,29" field="0"/>
+<property desc="0x2781284F" name="Landmark Effect" color="255,255,255" field="0" op_value="16"/>
+<property desc="0x099AFACD" name="Bulldoze Cost" color="255,215,29" field="0"/>
+<property desc="0xEA54D286" name="Maintenance Cost" color="255,215,29" field="0"/>
+<property desc="0x6AD54804" name="Maintenance Cost" color="255,215,29" field="0"/>
+<property desc="0x27812852" name="Power Generated" color="250,125,82" field="0"/>
+<property desc="0x27812854" name="Power Consumed" color="250,125,82" field="0"/>
+<property desc="0x88ED3303" name="Water Produced" color="250,125,82" field="0"/>
+<property desc="0xC8ED2D84" name="Water Consumed" color="250,125,82" field="0"/>
+<property desc="0x69220415" name="Capacity" color="250,125,82" field="0"/>
+<property desc="0x8922041B" name="Capacity" color="250,125,82" field="0"/>
+<property desc="0xA92AE446" name="EQ Boost" color="250,125,82" field="0"/>
+<property desc="0xC9299659" name="HQ Boost" color="250,125,82" field="0"/>
+<property desc="0xE90E25A3" name="Capacity of a transit building" color="250,125,82" field="0"/>
+<property desc="0xEA1CF220" name="Building Lifetime (months)" color="10,202,73" field="0" op="1/x" op_value="1"/>
+<property desc="0x691B42B3" name="Radius of effect (tiles)" color="10,202,73" field="0" op="/" op_value="16"/>
+<property desc="0x48D71ED2" name="Radius of effect (tiles)" color="10,202,73" field="0" op="/" op_value="16"/>
+<property desc="0x27812834" name="Number of residence or job $/$$/$$$" color="10,202,73" field="1"/>
+<property desc="0x27812834" name="Number of residence or job $/$$/$$$" color="10,202,73" field="3"/>
+<property desc="0x27812834" name="Number of residence or job $/$$/$$$" color="10,202,73" field="5"/>
+<property desc="0x27812851" name="Pollution amount (Air)" color="31,102,182" field="0"/>
+<property desc="0x27812851" name="Pollution amount (Water)" color="31,102,182" field="1"/>
+<property desc="0x27812851" name="Pollution amount (Garbage)" color="31,102,182" field="2"/>
+<property desc="0x27812851" name="Pollution amount (Radiation)" color="31,102,182" field="3"/>
+<property desc="0x68EE9764" name="Pollution radii (Air)" color="31,102,255" field="0"/>
+<property desc="0x68EE9764" name="Pollution radii (Water)" color="31,102,255" field="1"/>
+<property desc="0x68EE9764" name="Pollution radii (Garbage)" color="31,102,255" field="2"/>
+<property desc="0x68EE9764" name="Pollution radii (Radiation)" color="31,102,255" field="3"/>
+</properties>
+</bdlg_tweaker>
